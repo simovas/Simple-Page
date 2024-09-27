@@ -1,0 +1,67 @@
+@font-face {
+    font-family: fv;
+    src: url(./Fredoka-VariableFont_wdth\,wght.ttf);
+}
+
+h1,
+h2 {
+    text-align: center;
+}
+
+body {
+    font-family: fv;
+    background: #C1CFA1;
+    color: white;
+}
+
+.image {
+    margin: 0 3% 0 0;
+    height: auto;
+    width: 70%;
+}
+
+.menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    background: #E7CCCC;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+
+.aboutMe {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.column {
+    width: 50%;
+    min-height: 100px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;   /*columns are rovnomerne*/
+}
+
+.left {
+    width: 50%;
+    background: aqua;
+}
+
+.right {
+    width: 50%;
+    background: khaki;
+}

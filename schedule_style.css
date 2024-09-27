@@ -1,0 +1,44 @@
+@font-face {
+    font-family: fv;
+    src: url(./Fredoka-VariableFont_wdth\,wght.ttf);
+}
+
+h1,
+h2 {
+    text-align: center;
+}
+
+body {
+    font-family: fv;
+    background: #C1CFA1;
+    color: white;
+}
+
+.menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    background: #E7CCCC;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.day{
+    font-weight: bold;
+}
+
+tr:nth-of-type(odd) {
+    background: aqua;
+}
+
+tr:nth-of-type(even) {
+    background: rgb(128, 194, 99);
+}
