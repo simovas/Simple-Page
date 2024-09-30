@@ -1,6 +1,6 @@
 @font-face {
     font-family: fv;
-    src: url(./Fredoka-VariableFont_wdth\,wght.ttf);
+    src: url(./Poppins-Regular.ttf);
 }
 
 h1,
@@ -10,8 +10,8 @@ h2 {
 
 body {
     font-family: fv;
-    background: #C1CFA1;
-    color: white;
+    background: #7C93C3;
+    color: whitesmoke;
 }
 
 .menu {
@@ -20,7 +20,7 @@ body {
     padding: 0;
     display: flex;
     justify-content: space-around;
-    background: #E7CCCC;
+    background: #c7bdf2c9;
 }
 
 .menu a {
@@ -29,16 +29,46 @@ body {
     text-align: center;
     padding: 14px 20px;
     text-decoration: none;
+    
 }
 
-.day{
-    font-weight: bold;
+table{
+    display:table;
+    text-align: center;
+    border: 2px solid black;
 }
+
+td{
+    text-align: center;
+    border-top-color: rgb(55, 54, 54);
+    height: 5em;
+    width: 80px;
+    padding: 8px;
+    
+}
+
+.day, .hour{
+    font-weight: bold;
+    background: #6970a7 !important;
+}
+
 
 tr:nth-of-type(odd) {
-    background: aqua;
+    background: #F4EEFF;
 }
 
 tr:nth-of-type(even) {
-    background: rgb(128, 194, 99);
+    background: #DCD6F7;
+}
+
+.lect{
+    background: #A6B1E1;
+}
+
+.tuto{
+    background: #7C93C3;
+}
+
+.sport{
+    background: #B7B7B7;
 }

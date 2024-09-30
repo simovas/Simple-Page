@@ -1,6 +1,6 @@
 @font-face{
     font-family: fv;
-    src: url(./Fredoka-VariableFont_wdth\,wght.ttf);
+    src: url(./Poppins-Regular.ttf);
 }
 
 h1, h2{
@@ -9,7 +9,7 @@ h1, h2{
 
 body{
     font-family: fv;
-    background: #C1CFA1;
+    background: #7C93C3;
     color:white;
 }
 
@@ -19,7 +19,7 @@ body{
     padding: 0;
     display: flex;
     justify-content: space-around;
-    background: #E7CCCC;
+    background: #c7bdf2c9;
 }
 
 .menu a {

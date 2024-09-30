@@ -1,0 +1,32 @@
+@font-face {
+    font-family: fv;
+    src: url(./Poppins-Regular.ttf);
+}
+
+h1,
+h2 {
+    text-align: center;
+}
+
+body {
+    font-family: fv;
+    background: #7C93C3;
+    color: white;
+}
+
+.menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    background: #c7bdf2c9;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}

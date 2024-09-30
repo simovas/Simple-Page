@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="schedule_style.css">
-    <title>Document</title>
+    <title>Rozvrh🍇</title>
 </head>
 <body>
     <header>
         <nav>
-            <h1>Moja stranocka</h1>
+            <h1>Simona Šimová</h1>
             <ul class="menu">
+                <li><a href="./index.html"> O mne</a></li>
                 <li><a href="./autobiography.html"> Životopis</a></li>
                 <li><a href="./schedule.html"> Môj rozvrh</a></li>
                 <li><a href="./picture.html"> Obrázok</a></li>
@@ -18,113 +19,71 @@
         </nav>
     </header>
 
-    <tbody>
-    <table border="2">
-        <tr>
-            <th>Hod <br>zač</th>
-            <th>1  <br>7:00</th>
-            <th>2 <br>8:00</th>
-            <th>3 <br>9:00</th>
-            <th>4 <br>10:00</th>
-            <th>5 <br>11:00</th>
-            <th>6 <br>12:00</th>
-            <th>7 <br>13:00</th>
-            <th>8 <br>14:00</th>
-            <th>9 <br>14:00</th>
-            <th>10 <br>15:00</th>
-            <th>11 <br>16:00</th>
-            <th>12 <br>17:00</th>
-            <th>13 <br>18:00</th>
-            <th>14 <br>19:00</th>
-        </tr>
-
-        <tr>
-            <td class="day">Pon</td>
-            <td></td>
-            <td></td>
-            <td colspan="2 " style="background-color: #c5c5c5">AZA<br>ab300</td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-    
-        </tr>
-        <tr>
-            <td class="day">Uto</td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td class="day">Str</td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td class="day">Štv</td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td class="day">Pia</td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-    </tbody>
-</table>
+    <h2>Rozvrh hodín</h2>
+    <table>
+        <thead>
+            <tr class="hour">
+                <th>Hod<br>zač</th>
+                <th>1<br>7:00</th>
+                <th>2<br>8:00</th>
+                <th>3<br>9:00</th>
+                <th>4<br>10:00</th>
+                <th>5<br>11:00</th>
+                <th>6<br>12:00</th>
+                <th>7<br>13:00</th>
+                <th>8<br>14:00</th>
+                <th>9<br>15:00</th>
+                <th>10<br>16:00</th>
+                <th>11<br>17:00</th>
+                <th>12<br>18:00</th>
+                <th>13<br>19:00</th>
+                <th>14<br>20:00</th>
+                <th>15<br>21:00</th>
+            </tr>
+        </thead>
+        <tbody>     
+            <tr>
+                <td class="day">Pon</td>
+                <td>&nbsp;</td>
+                <td class="lect" colspan="2">AZA<br>cd300</td>
+                <td>&nbsp;</td>
+                <td class="sport" colspan="2">Futbal<br>telocvicna</td>
+                <td colspan="3"></td>
+                <td class="lect" colspan="2">SWI<br>cd300</td>
+                <td colspan="4"></td>
+            </tr>
+            <tr>
+                <td class="day">Uto</td>
+                <td></td>
+                <td class="lect" colspan="2">AZA<br>de300</td>
+                <td class="lect" colspan="2">WEBTE1<br>cd300</td>
+                <td></td>
+                <td class="tuto" colspan="2">os<br>c117b</td>
+                <td colspan="7"></td>
+            </tr>
+            <tr>
+                <td class="day">Str</td>
+                <td>&nbsp;</td>
+                <td class="lect"colspan="2">OS<br>bc300</td>
+                <td class="lect">SWI<br>bc300</td>
+                <td>&nbsp;</td>
+                <td class="tuto">swi<br>c117b</td>
+                <td class="lect" colspan="2">WEBTE1<br>cd300</td>
+                <td colspan="7"></td>
+            </tr>
+            <tr>
+                <td class="day">Štv</td>
+                <td></td>
+                <td class="tuto" colspan="2">webte1<br>cpuc</td>
+                <td class="tuto">aza<br>bc300</td>
+                <td colspan="11"></td>
+            </tr>
+            <tr>
+                <td class="day">Pia</td>
+                <td colspan="15"></td>
+            </tr>
+        </tbody>
+    </table>
 
 </body>
 </html>
