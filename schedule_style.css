@@ -1,50 +1,82 @@
 @font-face {
     font-family: fv;
-    src: url(./Poppins-Regular.ttf);
+    src: url(./fonts/Poppins-Regular.ttf);
 }
 
 h1,
 h2 {
     text-align: center;
+    font-size: 1.85em;
 }
 
 body {
+    overflow-x: hidden;
     font-family: fv;
     background: #7C93C3;
-    color: whitesmoke;
+    font-size: 100%;
+    color: white;
+
 }
 
 .menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
     list-style-type: none;
     margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: space-around;
-    background: #c7bdf2c9;
+    padding: 2em 0;
+    background: rgb(248 248 248 / 30%);
+    overflow: hidden;
+    border-radius: 2em;
+    box-shadow: 0 0 1em rgba(78, 78, 78, 0.187);
+}
+
+.menu li {
+    display: inline-block;
 }
 
 .menu a {
-    display: block;
     color: white;
     text-align: center;
-    padding: 14px 20px;
+    padding: 0.5em 3em;
+    margin: 0.8em;
+    display: block;
     text-decoration: none;
-    
+    background: rgb(123 147 195 / 24%);
+    font-size: 1.4em;
+    border-radius: 2em;
+    box-shadow: 0 0 20px rgb(255, 255, 255);
 }
 
 table{
     display:table;
     text-align: center;
-    border: 2px solid black;
+    border: 0.15em solid rgba(90, 90, 95, 0.629);
+    table-layout: fixed;
+
+}
+
+.tableContainer{
+    width: 100%;     
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+th{
+    height: 5em;
+    width: 5em;
+    padding: 0.5em;
+    text-align: center;
+    border-top-color: rgb(55, 54, 54);
 }
 
 td{
     text-align: center;
     border-top-color: rgb(55, 54, 54);
     height: 5em;
-    width: 80px;
-    padding: 8px;
-    
+    width: 5em;
+    padding: 0.5em;
 }
 
 .day, .hour{
@@ -70,5 +102,10 @@ tr:nth-of-type(even) {
 }
 
 .sport{
-    background: #B7B7B7;
+    background: #69728754;
+}
+
+footer {
+    text-align: center;
+    background-color: rgba(136, 136, 136, 0.561);
 }

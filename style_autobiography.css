@@ -1,51 +1,89 @@
 @font-face {
     font-family: fv;
-    src: url(./Poppins-Regular.ttf);
+    src: url(./fonts/Poppins-Regular.ttf);
 }
 
-h1,
+h1{
+    text-align: center;
+    font-size: 1.85em;
+}
 h2 {
     text-align: center;
+    font-size: 1.6em;
+    font-style:  normal;
+    padding: 0%;
+    margin: 1.4em 0 0 0;
+    background: rgba(124, 142, 200, 0.322);
+    border-radius: 2em;
+}
+
+h3{
+    font-size: 1.45em;
+    text-align: center;
+    padding: 0;
+    margin: 1em 0 0 0;
+    background: rgba(60, 57, 93, 0.158);
+    border-radius: 2em;
+    font-style: normal;
+}
+
+p{
+    text-align: center;
+    font-size: 1.1em;
 }
 
 body {
     font-family: fv;
     background: #7C93C3;
+    font-size: medium;
     color: white;
+
 }
 
-.image {
-    margin: 0 3% 0 0;
+img{
+    margin: 1em 3em 0 0;
     height: auto;
-    width: 70%;
+    width: 100%; 
+    border-radius: 2em;
+    
 }
 
 .menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
     list-style-type: none;
     margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: space-around;
-    background: #c7bdf2c9;
+    padding: 2em 0;
+    background: rgb(248 248 248 / 30%);
+    overflow: hidden;
+    border-radius: 2em;
+    box-shadow: 0 0 1em rgba(78, 78, 78, 0.187);
+}
+
+.menu li {
+    display: inline-block;
 }
 
 .menu a {
-    display: block;
     color: white;
     text-align: center;
-    padding: 14px 20px;
+    padding: 0.5em 3em;
+    margin: 0.8em;
+    display: block;
     text-decoration: none;
+    background: rgb(123 147 195 / 24%);
+    font-size: 1.4em;
+    border-radius: 2em;
+    box-shadow: 0 0 20px rgb(255, 255, 255);
 }
 
-
-.aboutMe {
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-}
 
 .column {
     width: 50%;
-    min-height: 100vh;
-    padding: 20px;
+    min-height: 150vh;
+    padding: 1.2em;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -57,11 +95,43 @@ body {
 }
 
 .left {
-    width: 50%;
-    background: aqua;
+    width: 27%;
+    background: rgba(154, 171, 207, 0.857);
+    border-top-left-radius: 2em;
 }
 
 .right {
-    width: 50%;
-    background: khaki;
+    width: 73%;
+    background: rgb(166, 180, 209);
+    border-top-right-radius: 2em;
+}
+
+.content{
+    margin-top: 2%;
+}
+
+.skills li{
+    list-style: none;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+ul{
+    padding: 0;
+    margin: 0;
+}
+
+a, address{
+    margin-left: 0.3em;
+    text-align: center;
+    font-size: 1em;
+}
+
+.special-h2{
+    margin: 1.4em 0 0.7em 0;
+}
+
+footer {
+    text-align: center;
+    background-color: rgba(136, 136, 136, 0.561);
 }
